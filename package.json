@@ -1,0 +1,31 @@
+{
+  "name": "md2pdf",
+  "version": "1.0.0",
+  "description": "Convert GitHub README markdown files into GitHub-styled PDFs",
+  "scripts": {
+    "test": "node bin/md2pdf.js test/fixture.md -o test/fixture.pdf"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "github-markdown-css": "^5.9.0",
+    "github-slugger": "^2.0.0",
+    "highlight.js": "^11.12.0",
+    "markdown-it": "^15.0.3",
+    "markdown-it-anchor": "^10.1.0",
+    "markdown-it-emoji": "^3.1.0",
+    "markdown-it-footnote": "^4.0.0",
+    "markdown-it-github-alerts": "^1.0.1",
+    "markdown-it-task-lists": "^2.1.1",
+    "puppeteer-core": "^25.19.0"
+  },
+  "bin": {
+    "md2pdf": "bin/md2pdf.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true
+}
